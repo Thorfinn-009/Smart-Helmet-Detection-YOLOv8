@@ -1,0 +1,18 @@
+[project]
+name = "smart-helmet-detection-yolov8"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "pandas>=3.1.1",
+    "pillow>=13.0.0",
+    "python-multipart>=0.0.34",
+    "pyyaml>=6.0.4",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "ultralytics>=8.4,<9",
+    "uvicorn[standard]>=0.54.0",
+]

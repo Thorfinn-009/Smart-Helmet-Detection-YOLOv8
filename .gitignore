@@ -10,3 +10,10 @@ helmet_dataset/
 runs/
 helmet_runs/
 wandb/
+config/README.md
+media/README.md
+notebooks/README.md
+.gitignore
+src/helmet_detection/README.md
+weights/README.md
+README.md
